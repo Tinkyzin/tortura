@@ -1,0 +1,88 @@
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #0f172a; /* azul bem escuro */
+  color: #e5e7eb; /* cinza claro */
+  justify-content: center; /* centraliza horizontal */
+  align-items: center;     /* centraliza vertical */
+  min-height: 100vh;       /* ocupa altura total da tela */
+  padding: 20px;           /* espaçamento nas bordas */
+}
+
+.container {
+  background-color: #111827;
+  /* padding: dois valores → vertical e horizontal */
+  padding: 30px 40px;
+  border-radius: 8px;
+  box-shadow: 0px 4px 15px rgba(0,0,0,0.5); /* sombra */
+  max-width: 400px; /* largura máxima do card */
+  width: 100%;      /* ocupa todo espaço até o limite */
+}
+
+header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+header h1 {
+  margin: 0;
+  color: #22c55e;
+}
+
+header p {
+  color: #9ca3af;
+  font-size: 14px;
+}
+
+.form-cadastro {
+  display: flex;
+  flex-direction: column; /* itens ficam em coluna */
+  gap: 12px;
+}
+
+label {
+  font-weight: bold;
+  font-size: 14px;
+  margin-bottom: 4px;
+}
+
+input, textarea {
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #1f2937;
+  background-color: #1f2937;
+  color: #e5e7eb;
+  font-size: 14px;
+}
+
+input:focus, textarea:focus {
+  outline: 2px solid #22c55e;
+  border-color: #22c55e;
+}
+
+textarea {
+  resize: vertical;
+}
+
+.checkbox {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+button {
+  margin-top: 10px;
+  padding: 12px;
+  background-color: #22c55e;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background-color: #16a34a;
+}
